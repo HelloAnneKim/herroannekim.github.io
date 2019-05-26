@@ -2,212 +2,218 @@
 <html>
 
 <head>
-<title>Anne Kim</title>
-<link rel="icon" 
-      type="image/png" 
-      href="images/favicon.ico">
+  <meta charset="UTF-8">
+  <meta name="description" content="This is Anne Kim's personal website.  Although she is associated with MIT and Secure AI Labs (SAIL), everything on the website is personal and reflects neither the views of MIT nor SAIL.">
+  <meta name="keywords" content="Anne, Kim, herroannekim, Anne Kim, MIT, Massachusetts Insitute of Technology, Secure AI Labs, SAIL, DEF CON, DEFCON, cyberbiosecurity, biology, computer science">
+  <meta name="author" content="Anne Kim">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<style>
-* {
-  box-sizing: border-box;
-}
+  <title>Anne Kim</title>
+  <link rel="icon" 
+        type="image/png" 
+        href="images/favicon.ico">
 
-body {
-  font-family: Garamond;
-  padding: 10px;
-  background: white;
-}
-
-/* Header/Blog Title */
-.header {
-  padding: 2px;
-  text-align: center;
-  background: white;
-}
-
-.header h1 {
-  font-size: 50px;
-}
-
-/* Style the top navigation bar */
-.topnav {
-  overflow: hidden;
-  background-color: #ffe68c;
-}
-
-/* Style the topnav links */
-.topnav a {
-  float: left;
-  display: block;
-  color: black;
-  text-align: center;
-  padding: 14px 16px;
-  text-decoration: none;
-}
-
-/* Change color on hover */
-.topnav a:hover {
-  background-color: #ffc700;
-  color: black;
-}
-
-/* Create two unequal columns that floats next to each other */
-/* Left column */
-.leftcolumn {   
-  float: left;
-  width: 25%;
-  background-color: white;
-  padding-left: 20px;
-}
-
-/* Right column */
-.rightcolumn {
-  float: left;
-  width: 75%;
-}
-
-/* Fake image */
-.fakeimg {
-  background-color: #aaa;
-  width: 100%;
-  padding: 20px;
-}
-
-/* Add a card effect for articles */
-.card {
-  background-color: white;
-  padding: 20px;
-  margin-top: 20px;
-}
-
-/* Clear floats after the columns */
-.row:after {
-  content: "";
-  display: table;
-  clear: both;
-}
-
-
-/*TODO: how to make the footer center*/
-.footer {
-  position: fixed;
-  z-index: 999;
-  bottom: 0px;
-  width: 100vw;
-  background-color: #fff7dd;
-  /*height: 2em;*/
-}
-
-
-/* Style the topnav links */
-.footer a {
-  float: left;
-  display: block;
-  color: black;
-  text-align: center;
-  padding: 10px 10px;
-  text-decoration: none;
-}
-
-
-/* Change color on hover */
-.footer a:hover {
-  background-color: #ffe68c;
-  color: black;
-}
-
-
-
-/* Responsive layout - when the screen is less than 800px wide, make the two columns stack on top of each other instead of next to each other */
-@media screen and (max-width: 800px) {
-  .leftcolumn, .rightcolumn {   
-    width: 100%;
-    padding: 0;
+  <style>
+  * {
+    box-sizing: border-box;
   }
-}
 
-/* Responsive layout - when the screen is less than 400px wide, make the navigation links stack on top of each other instead of next to each other */
-@media screen and (max-width: 400px) {
+  body {
+    font-family: Garamond;
+    padding: 10px;
+    background: white;
+  }
+
+  /* Header/Blog Title */
+  .header {
+    padding: 2px;
+    text-align: center;
+    background: white;
+  }
+
+  .header h1 {
+    font-size: 50px;
+  }
+
+  /* Style the top navigation bar */
+  .topnav {
+    overflow: hidden;
+    background-color: #ffe68c;
+  }
+
+  /* Style the topnav links */
   .topnav a {
-    float: none;
-    width: 100%;
+    float: left;
+    display: block;
+    color: black;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
   }
-}
-</style>
+
+  /* Change color on hover */
+  .topnav a:hover {
+    background-color: #ffc700;
+    color: black;
+  }
+
+  /* Create two unequal columns that floats next to each other */
+  /* Left column */
+  .leftcolumn {   
+    float: left;
+    width: 25%;
+    background-color: white;
+    padding-left: 20px;
+  }
+
+  /* Right column */
+  .rightcolumn {
+    float: left;
+    width: 75%;
+  }
+
+  /* Fake image */
+  .fakeimg {
+    background-color: #aaa;
+    width: 100%;
+    padding: 20px;
+  }
+
+  /* Add a card effect for articles */
+  .card {
+    background-color: white;
+    padding: 20px;
+    margin-top: 20px;
+  }
+
+  /* Clear floats after the columns */
+  .row:after {
+    content: "";
+    display: table;
+    clear: both;
+  }
+
+
+  /*TODO: how to make the footer center*/
+  .footer {
+    position: fixed;
+    z-index: 999;
+    bottom: 0px;
+    width: 100vw;
+    background-color: #fff7dd;
+    /*height: 2em;*/
+  }
+
+
+  /* Style the topnav links */
+  .footer a {
+    float: left;
+    display: block;
+    color: black;
+    text-align: center;
+    padding: 10px 10px;
+    text-decoration: none;
+  }
+
+
+  /* Change color on hover */
+  .footer a:hover {
+    background-color: #ffe68c;
+    color: black;
+  }
+
+
+
+  /* Responsive layout - when the screen is less than 800px wide, make the two columns stack on top of each other instead of next to each other */
+  @media screen and (max-width: 800px) {
+    .leftcolumn, .rightcolumn {   
+      width: 100%;
+      padding: 0;
+    }
+  }
+
+  /* Responsive layout - when the screen is less than 400px wide, make the navigation links stack on top of each other instead of next to each other */
+  @media screen and (max-width: 400px) {
+    .topnav a {
+      float: none;
+      width: 100%;
+    }
+  }
+  </style>
 </head>
+
 <body>
 
-<div class="header">
-  <h1>Anne Kim</h1>
-</div>
-
-<div class="topnav">
-  <a href="index.html">About</a>
-  <a href="blog.html">Blog</a>
-  <a href="recipes.html">Recipes</a>
-  <a href="photos.html">Photos</a>
-  <a href="personal_projects.html" style="float:right">Personal Projects</a>
-</div>
-
-<div class="row">
-
-<div class="leftcolumn">
-    <div class="card">
-      <img src="images/headshot_circle.png" alt="Anne Kim Headshot" width="100%" height="100%">
-      <p>I love my family, friends, and learning!  After MIT, I started a company called Secure AI Labs.  When I'm not doing CTO things, I'm baking, sporting, or learning mandolin.  I try a lot of silly things!</p>
-    </div>
-<!--     <div class="card">
-      <h3>Popular Post</h3>
-      <div class="fakeimg"><p>Image</p></div>
-      <div class="fakeimg"><p>Image</p></div>
-      <div class="fakeimg"><p>Image</p></div>
-    </div>
-    <div class="card">
-      <h3>Follow Me</h3>
-      <p>Some text..</p>
-    </div> -->
-</div>
-
-  <div class="rightcolumn">
-    <div class="card">
-      <h2>Brief Bio</h2>
-      <h5>As of May 1, 2019</h5>
-      <p>Anne Kim is co-founder and CTO of <a href="https://secureailabs.com/">Secure AI Labs</a>, which is based on her graduate work at MIT.  She worked with Professor Alex "Sandy" Pentland, principal investigator of <a href="https://www.media.mit.edu/groups/human-dynamics/overview/">the Human Dynamics Group</a> at the MIT Media Lab, on federated learning and blockchain solutions for clinical trial optimization using Open Algorithms (OPAL).  Outside of her research, Anne has done a number of different projects in computer science and molecular biology including: quantum chemistry simulations, genome-wide association studies, natural language processing for electronic health records, machine learning, and <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5895716/">cyberbiosecurity</a> work with the EFF, ACLU, and DEFCON.  Anne sees accessibility to healthcare as a right, and believes that the interface between biology, healthcare policy, and technology is a promising way to achieve that mission.</p>
-    </div>
-
-    <div class="card">
-      <h2>Talks</h2>
-      <h5>As of May 1, 2019</h5>
-      <p><a href="https://youtu.be/gunUUtdXjwU">Imagination In Action 2019</a></p>
-      <p><a href="https://youtu.be/NxFFwNCnGzM">The 2019 World Economic Forum</a></p>
-      <p><a href="https://youtu.be/Jni4o947OjA">DEF CON 2018</a></p>
-    </div>
-
-    <div class="card">
-      <h2>Writing</h2>
-      <h5>As of May 1, 2019</h5>
-      <!-- TODO: JAMIA Submission -->
-      <!-- <p>JAMIA</p>  -->
-      <p>Emily Alsetzer, Anne Kim. <a href="https://arxiv.org/abs/1810.12085">Extractive Summarization of EHR Discharge Notes</a></p>
-      <p>Shifa Zhang, Anne Kim, Dianbo Liu, Sandeep C. Nuckchady, Lauren Huang, Aditya Masurkar, Jingwei Zhang, Pratheek Karnatiz, Laura Martinez, Thomas Hardjono, Manolis Kellis, Zhizhuo Zhang. <a href="https://arxiv.org/abs/1811.01431">Genie: A Secure, Transparent Sharing and Services Platform for Genetic and Health Data</a></p>
-      <p>Anne Kim. <a href="https://blockchain.ieee.org/standards/clinicaltrialsforum-2018/white-board-challenge">IEEE Blockchain for Clinical Trials White Board Challenge: OPEN Trial Chain</a></p>
-      <!-- TODO: Find Thesis Link -->
-      <!-- <p><a href="https://">Thesis </a></p> -->
-      <p><a href="docs/GSET.pdf">Computational Protein Design</a> lmao. baby's first computational chemistry work ^~^</p>
-    </div>
+  <div class="header">
+    <h1>Anne Kim</h1>
   </div>
-  
-</div>
 
-<div class="footer">
-  <a href="docs/Anne_Kim_2019_May_Resume.pdf" style="float:center">Resume</a>
-  <a href="https://twitter.com/herroannekim" style="float:center">Twitter</a>
-  <a href="https://www.linkedin.com/in/herroannekim" style="float:center">LinkedIn</a>
-  <a href="https://github.com/herroannekim" style="float:center">Github</a>
-  <a href="https://keybase.io/herroannekim" style="float:center">Keybase</a>
-  <a href="mailto:anneykim@mit.edu" target="_top">Email</a>
-</div>
+  <div class="topnav">
+    <a href="index.html">About</a>
+    <a href="blog.html">Blog</a>
+    <a href="recipes.html">Recipes</a>
+    <a href="photos.html">Photos</a>
+    <a href="personal_projects.html" style="float:right">Personal Projects</a>
+  </div>
 
+  <div class="row">
+
+  <div class="leftcolumn">
+      <div class="card">
+        <img src="images/headshot_circle.png" alt="Anne Kim Headshot" width="100%" height="100%">
+        <p>I love my family, friends, and learning!  After MIT, I started a company called Secure AI Labs.  When I'm not doing CTO things, I'm baking, sporting, or learning mandolin.  I try a lot of silly things!</p>
+      </div>
+  <!--     <div class="card">
+        <h3>Popular Post</h3>
+        <div class="fakeimg"><p>Image</p></div>
+        <div class="fakeimg"><p>Image</p></div>
+        <div class="fakeimg"><p>Image</p></div>
+      </div>
+      <div class="card">
+        <h3>Follow Me</h3>
+        <p>Some text..</p>
+      </div> -->
+  </div>
+
+    <div class="rightcolumn">
+      <div class="card">
+        <h2>Brief Bio</h2>
+        <h5>As of May 1, 2019</h5>
+        <p>Anne Kim is co-founder and CTO of <a href="https://secureailabs.com/">Secure AI Labs</a>, which is based on her graduate work at MIT.  She worked with Professor Alex "Sandy" Pentland, principal investigator of <a href="https://www.media.mit.edu/groups/human-dynamics/overview/">the Human Dynamics Group</a> at the MIT Media Lab, on federated learning and blockchain solutions for clinical trial optimization using Open Algorithms (OPAL).  Outside of her research, Anne has done a number of different projects in computer science and molecular biology including: quantum chemistry simulations, genome-wide association studies, natural language processing for electronic health records, machine learning, and <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5895716/">cyberbiosecurity</a> work with the EFF, ACLU, and DEFCON.  Anne sees accessibility to healthcare as a right, and believes that the interface between biology, healthcare policy, and technology is a promising way to achieve that mission.</p>
+      </div>
+
+      <div class="card">
+        <h2>Talks</h2>
+        <h5>As of May 1, 2019</h5>
+        <p><a href="https://youtu.be/gunUUtdXjwU">Imagination In Action 2019</a></p>
+        <p><a href="https://youtu.be/NxFFwNCnGzM">The 2019 World Economic Forum</a></p>
+        <p><a href="https://youtu.be/Jni4o947OjA">DEF CON 2018</a></p>
+      </div>
+
+      <div class="card">
+        <h2>Writing</h2>
+        <h5>As of May 1, 2019</h5>
+        <!-- TODO: JAMIA Submission -->
+        <!-- <p>JAMIA</p>  -->
+        <p>Emily Alsetzer, Anne Kim. <a href="https://arxiv.org/abs/1810.12085">Extractive Summarization of EHR Discharge Notes</a></p>
+        <p>Shifa Zhang, Anne Kim, Dianbo Liu, Sandeep C. Nuckchady, Lauren Huang, Aditya Masurkar, Jingwei Zhang, Pratheek Karnatiz, Laura Martinez, Thomas Hardjono, Manolis Kellis, Zhizhuo Zhang. <a href="https://arxiv.org/abs/1811.01431">Genie: A Secure, Transparent Sharing and Services Platform for Genetic and Health Data</a></p>
+        <p>Anne Kim. <a href="https://blockchain.ieee.org/standards/clinicaltrialsforum-2018/white-board-challenge">IEEE Blockchain for Clinical Trials White Board Challenge: OPEN Trial Chain</a></p>
+        <!-- TODO: Find Thesis Link -->
+        <!-- <p><a href="https://">Thesis </a></p> -->
+        <p><a href="docs/GSET.pdf">Computational Protein Design</a> lmao. baby's first computational chemistry work ^~^</p>
+      </div>
+    </div>
+    
+  </div>
+
+  <div class="footer">
+    <a href="docs/Anne_Kim_2019_May_Resume.pdf" style="float:center">Resume</a>
+    <a href="https://twitter.com/herroannekim" style="float:center">Twitter</a>
+    <a href="https://www.linkedin.com/in/herroannekim" style="float:center">LinkedIn</a>
+    <a href="https://github.com/herroannekim" style="float:center">Github</a>
+    <a href="https://keybase.io/herroannekim" style="float:center">Keybase</a>
+    <a href="mailto:anneykim@mit.edu" target="_top">Email</a>
+  </div>
 </body>
 </html>
 

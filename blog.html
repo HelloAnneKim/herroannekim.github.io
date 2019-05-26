@@ -2,233 +2,240 @@
 <html>
 
 <head>
-<title>Anne Kim</title>
-<link rel="icon" 
-      type="image/png" 
-      href="images/favicon.ico">
+  <meta charset="UTF-8">
+  <meta name="description" content="This is Anne Kim's personal website.  Although she is associated with MIT and Secure AI Labs (SAIL), everything on the website is personal and reflects neither the views of MIT nor SAIL.">
+  <meta name="keywords" content="Anne, Kim, herroannekim, Anne Kim, MIT, Massachusetts Insitute of Technology, Secure AI Labs, SAIL, DEF CON, DEFCON, cyberbiosecurity, biology, computer science">
+  <meta name="author" content="Anne Kim">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<style>
-* {
-  box-sizing: border-box;
-}
+  <title>Anne Kim</title>
+  <link rel="icon" 
+        type="image/png" 
+        href="images/favicon.ico">
 
-body {
-  font-family: Garamond;
-  padding: 10px;
-  background: white;
-}
-
-/* Header/Blog Title */
-.header {
-  padding: 2px;
-  text-align: center;
-  background: white;
-}
-
-.header h1 {
-  font-size: 50px;
-}
-
-/* Style the top navigation bar */
-.topnav {
-  overflow: hidden;
-  background-color: #ffe68c;
-}
-
-/* Style the topnav links */
-.topnav a {
-  float: left;
-  display: block;
-  color: black;
-  text-align: center;
-  padding: 14px 16px;
-  text-decoration: none;
-}
-
-/* Change color on hover */
-.topnav a:hover {
-  background-color: #ffc700;
-  color: black;
-}
-
-/* Create two unequal columns that floats next to each other */
-/* Left column */
-.leftcolumn {   
-  float: left;
-  width: 25%;
-  background-color: white;
-  padding-left: 20px;
-}
-
-/* Right column */
-.rightcolumn {
-  float: left;
-  width: 75%;
-}
-
-/* Fake image */
-.fakeimg {
-  background-color: #aaa;
-  width: 100%;
-  padding: 20px;
-}
-
-/* Add a card effect for articles */
-.card {
-  background-color: white;
-  padding: 20px;
-  margin-top: 20px;
-}
-
-/* Clear floats after the columns */
-.row:after {
-  content: "";
-  display: table;
-  clear: both;
-}
-
-
-/*TODO: how to make the footer center*/
-.footer {
-  position: fixed;
-  z-index: 999;
-  bottom: 0px;
-  width: 100vw;
-  background-color: #fff7dd;
-  /*height: 2em;*/
-}
-
-
-/* Style the topnav links */
-.footer a {
-  float: left;
-  display: block;
-  color: black;
-  text-align: center;
-  padding: 10px 10px;
-  text-decoration: none;
-}
-
-
-/* Change color on hover */
-.footer a:hover {
-  background-color: #ffe68c;
-  color: black;
-}
-
-
-
-/* Responsive layout - when the screen is less than 800px wide, make the two columns stack on top of each other instead of next to each other */
-@media screen and (max-width: 800px) {
-  .leftcolumn, .rightcolumn {   
-    width: 100%;
-    padding: 0;
+  <style>
+  * {
+    box-sizing: border-box;
   }
-}
 
-/* Responsive layout - when the screen is less than 400px wide, make the navigation links stack on top of each other instead of next to each other */
-@media screen and (max-width: 400px) {
+  body {
+    font-family: Garamond;
+    padding: 10px;
+    background: white;
+  }
+
+  /* Header/Blog Title */
+  .header {
+    padding: 2px;
+    text-align: center;
+    background: white;
+  }
+
+  .header h1 {
+    font-size: 50px;
+  }
+
+  /* Style the top navigation bar */
+  .topnav {
+    overflow: hidden;
+    background-color: #ffe68c;
+  }
+
+  /* Style the topnav links */
   .topnav a {
-    float: none;
-    width: 100%;
+    float: left;
+    display: block;
+    color: black;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
   }
-}
-</style>
+
+  /* Change color on hover */
+  .topnav a:hover {
+    background-color: #ffc700;
+    color: black;
+  }
+
+  /* Create two unequal columns that floats next to each other */
+  /* Left column */
+  .leftcolumn {   
+    float: left;
+    width: 25%;
+    background-color: white;
+    padding-left: 20px;
+  }
+
+  /* Right column */
+  .rightcolumn {
+    float: left;
+    width: 75%;
+  }
+
+  /* Fake image */
+  .fakeimg {
+    background-color: #aaa;
+    width: 100%;
+    padding: 20px;
+  }
+
+  /* Add a card effect for articles */
+  .card {
+    background-color: white;
+    padding: 20px;
+    margin-top: 20px;
+  }
+
+  /* Clear floats after the columns */
+  .row:after {
+    content: "";
+    display: table;
+    clear: both;
+  }
+
+
+  /*TODO: how to make the footer center*/
+  .footer {
+    position: fixed;
+    z-index: 999;
+    bottom: 0px;
+    width: 100vw;
+    background-color: #fff7dd;
+    /*height: 2em;*/
+  }
+
+
+  /* Style the topnav links */
+  .footer a {
+    float: left;
+    display: block;
+    color: black;
+    text-align: center;
+    padding: 10px 10px;
+    text-decoration: none;
+  }
+
+
+  /* Change color on hover */
+  .footer a:hover {
+    background-color: #ffe68c;
+    color: black;
+  }
+
+
+
+  /* Responsive layout - when the screen is less than 800px wide, make the two columns stack on top of each other instead of next to each other */
+  @media screen and (max-width: 800px) {
+    .leftcolumn, .rightcolumn {   
+      width: 100%;
+      padding: 0;
+    }
+  }
+
+  /* Responsive layout - when the screen is less than 400px wide, make the navigation links stack on top of each other instead of next to each other */
+  @media screen and (max-width: 400px) {
+    .topnav a {
+      float: none;
+      width: 100%;
+    }
+  }
+  </style>
 </head>
+
 <body>
 
-<div class="header">
-  <h1>Anne Kim</h1>
-</div>
-
-<div class="topnav">
-  <a href="index.html">About</a>
-  <a href="blog.html">Blog</a>
-  <a href="recipes.html">Recipes</a>
-  <a href="photos.html">Photos</a>
-  <a href="personal_projects.html" style="float:right">Personal Projects</a>
-</div>
-
-<div class="row">
-
-<div class="leftcolumn">
-    <div class="card">
-      <img src="images/80s_anne.png" alt="Anne Kim 80s" width="100%" height="100%">
-      <p>I love my family, friends, and learning!  After MIT, I started a company called Secure AI Labs.  When I'm not doing CTO things, I'm baking, sporting, or learning mandolin.</p>
-    </div>
-</div>
-
-  <div class="rightcolumn">
-    <p>I also have a <a href="https://medium.com/@Herroannekim">Medium Account</a> but that's not libre, so I'm going to resist
-    the urge to post there and instead post here where I can control my content and live FREE</p>
-    
-    <div class="card">
-      <h2>Making a Libre Personal Website</h2>
-      <h5>May 26, 2019</h5>
-      <p>I've tried to make a personal website at least a dozen times.  My hubris as someone who studied computer science
-      has refused me the ease of using services like wordpress, wix, etc.  I want to build it myself godamnit!!  This means that
-      I've instead created, putz, deleted, recreated, etc my github pages repo ad nauseam because I would plateau in where I would understand how to edit a Jekyll template.  Prior to this website, I gave up and just got a bootstrap template but even that was not super great because I wasn't quite sure how all the css interacted with this strange javascript that would load my photo in a spinny way that broke a lot of browsers. puck javascript >:( </p>
-      <h4>I wanted a personal website that was</h4>
-      <ul>
-        <li>Not not coding</li>
-        <li>but still easy to edit</li>
-        <li>Gratis</li>
-        <li>but also libre (because! and also javascript dependencies are a pain)</li>
-      </ul> 
-      <p>And so my next step was to call in the experts... <a href="mailto:csail-related@csail.mit.edu" target="_top">  csail-related@csail.mit.edu</a></p> 
-      <img src="images/2019/libre-website.png" alt="libre website call" width="100%" height="100%">
-    
-      <p>Here was the breakdown for suggestions:</p>
-      <h4>Domain Names</h4>
-      <ul>
-          <li><a href="https://pair.com/">Pair</a>: hosting and domains for $6/month</li>
-          <li><a href="https://domains.google/">Google Domains</a>: easy but also Google</li>
-          <li><a href="https://www.namecheap.com/">NameCheap</a>: cheap and not Google!</li>
-          <li><a href="http://www.positive-internet.com/">Positive-Internet</a>: RMS approved hosting and domain names</li>
-      </ul> 
-      <h4>Hosting</h4>
-      <ul>
-          <li><a href="https://pages.github.com/">Github Pages</a>: gratis!</li>
-          <li><a href="https://pair.com/">Pair</a>: hosting and domains for $6/month</li>
-          <li><a href="https://drupalcloud.mit.edu">Drupal Cloud</a>: hosting is gratis for MIT</li>
-          <li><a href="https://www.endoffice.com/minicolo.html">EndOffice</a>: Colocation of a personal machine because <a href="https://blog.codinghorror.com/the-cloud-is-just-someone-elses-computer/">the cloud is just someone else's computer</a></li>
-          <li><a href="https://www.linode.com/">Linode</a>: VPS option, but their website has some javascript</li>
-          <li><a href="http://www.positive-internet.com/">Positive-Internet</a>: RMS approved hosting and domain names</li>
-          <li><a href="https://www.webarchitects.co.uk/">Webarchitects Co-operative</a>: A ethical and green web hosting co-op (OMG CUTE)</li>
-          <li><a href="https://www.nearlyfreespeech.net/">Nearly Free Speech</a>: cheap hosting that's pay as you go</li>
-          
-      </ul> 
-      <h4>Templates</h4>
-      <ul>
-          <li><a href="https://pages.github.com/">Drupal</a>: mostly gratis, but can be a bit complicated with the javascript</li>
-          <li><a href="https://jekyllrb.com/">Jekyll</a>: easy blogging with just markdown but the ruby gems for the templates sometimes break because of their dependencies</li>
-          <li><a href="https://gohugo.io/">Hugo</a>: A little better than Jekyll because it's in Go and not Ruby</li>
-          <li><a href="https://nextjs.org/">Next</a>: But javascript</li>
-          <li><a href="http://mavo.io/ ">Mavo</a>: light javascript</li>
-          <li><a href="https://takoshell.org">Takoshell</a>: A simple python script that adds a common header/footer to all the separate pages on a site</li>
-      </ul> 
-      <p>Since I already had the domain name, I stuck with NameCheap.  However, in the future, I would consider <b>Positive-Internet</b>  but their site is <i>http</i> and not <i>https</i> so I'm a little weirded out.  If anybody know wtf they're not https, lmk!</p>
-      <p>I've tried <b>Github pages</b> before but it kind of sucks that you can only have one page per user.  For now, I think that's what I'm going to use, but in the future I would probably opt for <b>Webarchitects Co-operative</b> because they're ethical, green, and a co-op (reminds me of the beloved warmth of MIT's vegan co-op <a href="https://pika.mit.edu/">Pika</a>).</p>
-      <p>The most stressful decision decision was definitely the template.  There are so many opinions about how to compare all of the platforms and the decision just explodes when you consider all the different templates each platform has.  In the end I listened to my friend <a href="https://twitter.com/_joelsimon">Joel Simon</a>  who had the simplest preference: <b>just. use. html&css</b>.  I'm so surprised that no one on csail-related--not even W3--suggested that I just use html.  I guess people thought it was too difficult?  Turns out it was actually the easiest and fastest for me!</p>
-      <p>I literally started with their <a href="https://www.w3schools.com/howto/howto_make_a_website.asp">How To - Make a Website</a> and played with the editor they give.  When I made some decent changes, I'd just copypasta it to my sublime window next door, and make a commit so I had version control (I also just started a github repo).  Later today, I'll just host it and see what happens.  I think I should also get an SSL cert so that I get that sweet <i>http</i><b>s</b> redirect so I don't look sketchy.  Might take a while.  Weeeeee! glad that I did!</p>
-
-      
-      <p>p.s. Joel's personal <a href="http://joelsimon.net/">website</a> is awesome both visually and content-wise</p>
-    </div>
-    <p> </p>
-    <p> </p>
+  <div class="header">
+    <h1>Anne Kim</h1>
   </div>
-  
-</div>
 
-<div class="footer">
-  <a href="docs/Anne_Kim_2019_May_Resume.pdf" style="float:center">Resume</a>
-  <a href="https://twitter.com/herroannekim" style="float:center">Twitter</a>
-  <a href="https://www.linkedin.com/in/herroannekim" style="float:center">LinkedIn</a>
-  <a href="https://github.com/herroannekim" style="float:center">Github</a>
-  <a href="https://keybase.io/herroannekim" style="float:center">Keybase</a>
-  <a href="mailto:anneykim@mit.edu" target="_top">Email</a>
-</div>
+  <div class="topnav">
+    <a href="index.html">About</a>
+    <a href="blog.html">Blog</a>
+    <a href="recipes.html">Recipes</a>
+    <a href="photos.html">Photos</a>
+    <a href="personal_projects.html" style="float:right">Personal Projects</a>
+  </div>
+
+  <div class="row">
+
+  <div class="leftcolumn">
+      <div class="card">
+        <img src="images/80s_anne.png" alt="Anne Kim 80s" width="100%" height="100%">
+        <p>I love my family, friends, and learning!  After MIT, I started a company called Secure AI Labs.  When I'm not doing CTO things, I'm baking, sporting, or learning mandolin.</p>
+      </div>
+  </div>
+
+    <div class="rightcolumn">
+      <p>I also have a <a href="https://medium.com/@Herroannekim">Medium Account</a> but that's not libre, so I'm going to resist
+      the urge to post there and instead post here where I can control my content and live FREE</p>
+      
+      <div class="card">
+        <h2>Making a Libre Personal Website</h2>
+        <h5>May 26, 2019</h5>
+        <p>I've tried to make a personal website at least a dozen times.  My hubris as someone who studied computer science
+        has refused me the ease of using services like wordpress, wix, etc.  I want to build it myself godamnit!!  This means that
+        I've instead created, putz, deleted, recreated, etc my github pages repo ad nauseam because I would plateau in where I would understand how to edit a Jekyll template.  Prior to this website, I gave up and just got a bootstrap template but even that was not super great because I wasn't quite sure how all the css interacted with this strange javascript that would load my photo in a spinny way that broke a lot of browsers. puck javascript >:( </p>
+        <h4>I wanted a personal website that was</h4>
+        <ul>
+          <li>Not not coding</li>
+          <li>but still easy to edit</li>
+          <li>Gratis</li>
+          <li>but also libre (because! and also javascript dependencies are a pain)</li>
+        </ul> 
+        <p>And so my next step was to call in the experts... <a href="mailto:csail-related@csail.mit.edu" target="_top">  csail-related@csail.mit.edu</a></p> 
+        <img src="images/2019/libre-website.png" alt="libre website call" width="100%" height="100%">
+      
+        <p>Here was the breakdown for suggestions:</p>
+        <h4>Domain Names</h4>
+        <ul>
+            <li><a href="https://pair.com/">Pair</a>: hosting and domains for $6/month</li>
+            <li><a href="https://domains.google/">Google Domains</a>: easy but also Google</li>
+            <li><a href="https://www.namecheap.com/">NameCheap</a>: cheap and not Google!</li>
+            <li><a href="http://www.positive-internet.com/">Positive-Internet</a>: RMS approved hosting and domain names</li>
+        </ul> 
+        <h4>Hosting</h4>
+        <ul>
+            <li><a href="https://pages.github.com/">Github Pages</a>: gratis!</li>
+            <li><a href="https://pair.com/">Pair</a>: hosting and domains for $6/month</li>
+            <li><a href="https://drupalcloud.mit.edu">Drupal Cloud</a>: hosting is gratis for MIT</li>
+            <li><a href="https://www.endoffice.com/minicolo.html">EndOffice</a>: Colocation of a personal machine because <a href="https://blog.codinghorror.com/the-cloud-is-just-someone-elses-computer/">the cloud is just someone else's computer</a></li>
+            <li><a href="https://www.linode.com/">Linode</a>: VPS option, but their website has some javascript</li>
+            <li><a href="http://www.positive-internet.com/">Positive-Internet</a>: RMS approved hosting and domain names</li>
+            <li><a href="https://www.webarchitects.co.uk/">Webarchitects Co-operative</a>: A ethical and green web hosting co-op (OMG CUTE)</li>
+            <li><a href="https://www.nearlyfreespeech.net/">Nearly Free Speech</a>: cheap hosting that's pay as you go</li>
+            
+        </ul> 
+        <h4>Templates</h4>
+        <ul>
+            <li><a href="https://pages.github.com/">Drupal</a>: mostly gratis, but can be a bit complicated with the javascript</li>
+            <li><a href="https://jekyllrb.com/">Jekyll</a>: easy blogging with just markdown but the ruby gems for the templates sometimes break because of their dependencies</li>
+            <li><a href="https://gohugo.io/">Hugo</a>: A little better than Jekyll because it's in Go and not Ruby</li>
+            <li><a href="https://nextjs.org/">Next</a>: But javascript</li>
+            <li><a href="http://mavo.io/ ">Mavo</a>: light javascript</li>
+            <li><a href="https://takoshell.org">Takoshell</a>: A simple python script that adds a common header/footer to all the separate pages on a site</li>
+        </ul> 
+        <p>Since I already had the domain name, I stuck with NameCheap.  However, in the future, I would consider <b>Positive-Internet</b>  but their site is <i>http</i> and not <i>https</i> so I'm a little weirded out.  If anybody know wtf they're not https, lmk!</p>
+        <p>I've tried <b>Github pages</b> before but it kind of sucks that you can only have one page per user.  For now, I think that's what I'm going to use, but in the future I would probably opt for <b>Webarchitects Co-operative</b> because they're ethical, green, and a co-op (reminds me of the beloved warmth of MIT's vegan co-op <a href="https://pika.mit.edu/">Pika</a>).</p>
+        <p>The most stressful decision decision was definitely the template.  There are so many opinions about how to compare all of the platforms and the decision just explodes when you consider all the different templates each platform has.  In the end I listened to my friend <a href="https://twitter.com/_joelsimon">Joel Simon</a>  who had the simplest preference: <b>just. use. html&css</b>.  I'm so surprised that no one on csail-related--not even W3--suggested that I just use html.  I guess people thought it was too difficult?  Turns out it was actually the easiest and fastest for me!</p>
+        <p>I literally started with their <a href="https://www.w3schools.com/howto/howto_make_a_website.asp">How To - Make a Website</a> and played with the editor they give.  When I made some decent changes, I'd just copypasta it to my sublime window next door, and make a commit so I had version control (I also just started a github repo).  Later today, I'll just host it and see what happens.  I think I should also get an SSL cert so that I get that sweet <i>http</i><b>s</b> redirect so I don't look sketchy.  Might take a while.  Weeeeee! glad that I did!</p>
+
+        
+        <p>p.s. Joel's personal <a href="http://joelsimon.net/">website</a> is awesome both visually and content-wise</p>
+      </div>
+      <p> </p>
+      <p> </p>
+    </div>
+    
+  </div>
+
+  <div class="footer">
+    <a href="docs/Anne_Kim_2019_May_Resume.pdf" style="float:center">Resume</a>
+    <a href="https://twitter.com/herroannekim" style="float:center">Twitter</a>
+    <a href="https://www.linkedin.com/in/herroannekim" style="float:center">LinkedIn</a>
+    <a href="https://github.com/herroannekim" style="float:center">Github</a>
+    <a href="https://keybase.io/herroannekim" style="float:center">Keybase</a>
+    <a href="mailto:anneykim@mit.edu" target="_top">Email</a>
+  </div>
 
 </body>
 </html>

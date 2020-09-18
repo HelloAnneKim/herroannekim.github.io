@@ -1,0 +1,6 @@
+# Please don't crawl things I don't want you to
+
+User-agent: *
+
+Disallow: /loves/
+Disallow: /loves/you.html

@@ -12,134 +12,7 @@
   <link rel="icon" 
         type="image/png" 
         href="images/favicon.ico">
-
-  <style>
-  * {
-    box-sizing: border-box;
-  }
-
-  body {
-    font-family: Garamond;
-    padding: 10px;
-    background: white;
-  }
-
-  /* Header/Blog Title */
-  .header {
-    padding: 2px;
-    text-align: center;
-    background: white;
-  }
-
-  .header h1 {
-    font-size: 50px;
-  }
-
-  /* Style the top navigation bar */
-  .topnav {
-    overflow: hidden;
-    background-color: #ffe68c;
-  }
-
-  /* Style the topnav links */
-  .topnav a {
-    float: left;
-    display: block;
-    color: black;
-    text-align: center;
-    padding: 14px 16px;
-    text-decoration: none;
-  }
-
-  /* Change color on hover */
-  .topnav a:hover {
-    background-color: #ffc700;
-    color: black;
-  }
-
-  /* Create two unequal columns that floats next to each other */
-  /* Left column */
-  .leftcolumn {   
-    float: left;
-    width: 25%;
-    background-color: white;
-    padding-left: 20px;
-  }
-
-  /* Right column */
-  .rightcolumn {
-    float: left;
-    width: 75%;
-  }
-
-  /* Fake image */
-  .fakeimg {
-    background-color: #aaa;
-    width: 100%;
-    padding: 20px;
-  }
-
-  /* Add a card effect for articles */
-  .card {
-    background-color: white;
-    padding: 20px;
-    margin-top: 20px;
-  }
-
-  /* Clear floats after the columns */
-  .row:after {
-    content: "";
-    display: table;
-    clear: both;
-  }
-
-
-  /*TODO: how to make the footer center*/
-  .footer {
-    position: fixed;
-    z-index: 999;
-    bottom: 0px;
-    width: 100vw;
-    background-color: #fff7dd;
-    /*height: 2em;*/
-  }
-
-
-  /* Style the topnav links */
-  .footer a {
-    float: left;
-    display: block;
-    color: black;
-    text-align: center;
-    padding: 10px 10px;
-    text-decoration: none;
-  }
-
-
-  /* Change color on hover */
-  .footer a:hover {
-    background-color: #ffe68c;
-    color: black;
-  }
-
-
-
-  /* Responsive layout - when the screen is less than 800px wide, make the two columns stack on top of each other instead of next to each other */
-  @media screen and (max-width: 800px) {
-    .leftcolumn, .rightcolumn {   
-      width: 100%;
-      padding: 0;
-    }
-  }
-
-  /* Responsive layout - when the screen is less than 400px wide, make the navigation links stack on top of each other instead of next to each other */
-  @media screen and (max-width: 400px) {
-    .topnav a {
-      float: none;
-      width: 100%;
-    }
-  }
-  </style>
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
@@ -150,10 +23,9 @@
 
   <div class="topnav">
     <a href="index.html">About</a>
-    <a href="blog.html">Blog</a>
-    <a href="recipes.html">Recipes</a>
-    <a href="photos.html">Photos</a>
-    <a href="personal_projects.html" style="float:right">Personal Projects</a>
+    <a href="projects.html">Projects</a>
+    <a href="photos.html">Photography</a>
+    <a href="blog.html" class="float-right">how I wrote this website</a>
   </div>
 
   <div class="row">
@@ -161,14 +33,20 @@
   <div class="leftcolumn">
       <div class="card">
         <img src="images/80s_anne.png" alt="Anne Kim 80s" width="100%" height="100%">
-        <p>I love my family, friends, and learning!  After MIT, I started a company called Secure AI Labs.  When I'm not doing CTO things, I'm baking, sporting, or learning mandolin.</p>
+        <p>writing!</p>
       </div>
-  </div>
+    </div>
 
     <div class="rightcolumn">
-      <p>I also have a <a href="https://medium.com/@Herroannekim">Medium Account</a> but that's not libre, so I'm going to resist
-      the urge to post there and instead post here where I can control my content and live FREE</p>
+      <!-- <p>I also have a <a href="https://medium.com/@Herroannekim">Medium Account</a> but that's not libre, so I'm going to resist -->
+      <!-- the urge to post there and instead post here where I can control my content and live FREE</p> -->
       
+      <div class="card">
+        <h2>Handwriting HTML</h2>
+        <h5>As of Jan 27, 2026</h5>
+        <p>I continue to handwrite my HTML because I've been inspired by the <a href="https://html.energy">HTML Energy</a> movement.</p>
+        <p>Because I use this personal website for projects explicit, implicit, and hidden, I think it's fun to let it all hangout organically for the audience to uncover.</p>
+      </div>
       <div class="card">
         <h2>Making a Libre Personal Website</h2>
         <h5>May 26, 2019</h5>
@@ -222,19 +100,15 @@
         
         <p>p.s. Joel's personal <a href="http://joelsimon.net/">website</a> is awesome both visually and content-wise</p>
       </div>
-      <p> </p>
-      <p> </p>
     </div>
     
   </div>
 
   <div class="footer">
-    <a href="docs/Anne_Kim_2019_May_Resume.pdf" style="float:center">Resume</a>
-    <a href="https://twitter.com/herroannekim" style="float:center">Twitter</a>
-    <a href="https://www.linkedin.com/in/herroannekim" style="float:center">LinkedIn</a>
-    <a href="https://github.com/herroannekim" style="float:center">Github</a>
-    <a href="https://keybase.io/herroannekim" style="float:center">Keybase</a>
-    <a href="mailto:anneykim@mit.edu" target="_top">Email</a>
+    <a href="docs/Anne_Kim_resume_1page_2026.pdf">Resume</a>
+    <a href="https://www.linkedin.com/in/helloannekim">LinkedIn</a>
+    <a href="https://github.com/helloannekim">Github</a>
+    <a href="mailto:annekim@alum.mit.edu" target="_top">Email</a>
   </div>
 
 </body>

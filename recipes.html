@@ -12,134 +12,7 @@
   <link rel="icon" 
         type="image/png" 
         href="images/favicon.ico">
-
-  <style>
-  * {
-    box-sizing: border-box;
-  }
-
-  body {
-    font-family: Garamond;
-    padding: 10px;
-    background: white;
-  }
-
-  /* Header/Blog Title */
-  .header {
-    padding: 2px;
-    text-align: center;
-    background: white;
-  }
-
-  .header h1 {
-    font-size: 50px;
-  }
-
-  /* Style the top navigation bar */
-  .topnav {
-    overflow: hidden;
-    background-color: #ffe68c;
-  }
-
-  /* Style the topnav links */
-  .topnav a {
-    float: left;
-    display: block;
-    color: black;
-    text-align: center;
-    padding: 14px 16px;
-    text-decoration: none;
-  }
-
-  /* Change color on hover */
-  .topnav a:hover {
-    background-color: #ffc700;
-    color: black;
-  }
-
-  /* Create two unequal columns that floats next to each other */
-  /* Left column */
-  .leftcolumn {   
-    float: left;
-    width: 25%;
-    background-color: white;
-    padding-left: 20px;
-  }
-
-  /* Right column */
-  .rightcolumn {
-    float: left;
-    width: 75%;
-  }
-
-  /* Fake image */
-  .fakeimg {
-    background-color: #aaa;
-    width: 100%;
-    padding: 20px;
-  }
-
-  /* Add a card effect for articles */
-  .card {
-    background-color: white;
-    padding: 20px;
-    margin-top: 20px;
-  }
-
-  /* Clear floats after the columns */
-  .row:after {
-    content: "";
-    display: table;
-    clear: both;
-  }
-
-
-  /*TODO: how to make the footer center*/
-  .footer {
-    position: fixed;
-    z-index: 999;
-    bottom: 0px;
-    width: 100vw;
-    background-color: #fff7dd;
-    /*height: 2em;*/
-  }
-
-
-  /* Style the topnav links */
-  .footer a {
-    float: left;
-    display: block;
-    color: black;
-    text-align: center;
-    padding: 10px 10px;
-    text-decoration: none;
-  }
-
-
-  /* Change color on hover */
-  .footer a:hover {
-    background-color: #ffe68c;
-    color: black;
-  }
-
-
-
-  /* Responsive layout - when the screen is less than 800px wide, make the two columns stack on top of each other instead of next to each other */
-  @media screen and (max-width: 800px) {
-    .leftcolumn, .rightcolumn {   
-      width: 100%;
-      padding: 0;
-    }
-  }
-
-  /* Responsive layout - when the screen is less than 400px wide, make the navigation links stack on top of each other instead of next to each other */
-  @media screen and (max-width: 400px) {
-    .topnav a {
-      float: none;
-      width: 100%;
-    }
-  }
-  </style>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
@@ -149,10 +22,9 @@
 
   <div class="topnav">
     <a href="index.html">About</a>
-    <a href="blog.html">Blog</a>
-    <a href="recipes.html">Recipes</a>
-    <a href="photos.html">Photos</a>
-    <a href="personal_projects.html" style="float:right">Personal Projects</a>
+    <a href="projects.html">Projects</a>
+    <a href="photos.html">Photography</a>
+    <a href="blog.html" class="float-right">how I wrote this website</a>
   </div>
 
   <div class="row">
@@ -170,7 +42,6 @@
         <h5>May 26, 2019</h5>
         <p>This revives my project <a href="https://github.com/herroannekim/Eaterative-Development">Eaterative Development</a> which was a fun baking blog I made</p>
         <p>Then I got frustrated with jekyll and abandoned the project.  Here is a modicum of these recipes.  I'll organize more later</p>
-        <!-- TODO: please organize recipes soon -->
       </div>  
       <div class="card">
         <h2>GF, DF, Challah</h2>
@@ -192,19 +63,15 @@
         <h5>Sept 4, 2016</h5>
         <p>Here's the <a href="recipes/recipe_tldr/2016-09-04-tldr-banana-bread-1-0.md">recipe</a> for some banana bread</p>
       </div>
-      <p> </p>
-      <p> </p>
     </div>
     
   </div>
 
   <div class="footer">
-    <a href="docs/Anne_Kim_2019_May_Resume.pdf" style="float:center">Resume</a>
-    <a href="https://twitter.com/herroannekim" style="float:center">Twitter</a>
-    <a href="https://www.linkedin.com/in/herroannekim" style="float:center">LinkedIn</a>
-    <a href="https://github.com/herroannekim" style="float:center">Github</a>
-    <a href="https://keybase.io/herroannekim" style="float:center">Keybase</a>
-    <a href="mailto:anneykim@mit.edu" target="_top">Email</a>
+    <a href="docs/Anne_Kim_resume_1page_2026.pdf">Resume</a>
+    <a href="https://www.linkedin.com/in/helloannekim">LinkedIn</a>
+    <a href="https://github.com/helloannekim">Github</a>
+    <a href="mailto:annekim@alum.mit.edu" target="_top">Email</a>
   </div>
 
 </body>

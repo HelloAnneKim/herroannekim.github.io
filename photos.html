@@ -12,133 +12,7 @@
   <link rel="icon" 
         type="image/png" 
         href="images/favicon.ico">
-
-  <style>
-
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      font-family: Garamond;
-      padding: 10px;
-      background: white;
-    }
-
-    /* Header/Blog Title */
-    .header {
-      padding: 2px;
-      text-align: center;
-      background: white;
-    }
-
-    .header h1 {
-      font-size: 50px;
-    }
-
-    /* Style the top navigation bar */
-    .topnav {
-      overflow: hidden;
-      background-color: #ffe68c;
-    }
-
-    /* Style the topnav links */
-    .topnav a {
-      float: left;
-      display: block;
-      color: black;
-      text-align: center;
-      padding: 14px 16px;
-      text-decoration: none;
-    }
-
-    /* Change color on hover */
-    .topnav a:hover {
-      background-color: #ffc700;
-      color: black;
-    }
-
-    /* Create two unequal columns that floats next to each other */
-    /* Left column */
-    .leftcolumn {   
-      float: left;
-      width: 25%;
-      background-color: white;
-      padding-left: 20px;
-    }
-
-    /* Right column */
-    .rightcolumn {
-      float: left;
-      width: 75%;
-    }
-
-    /* Fake image */
-    .fakeimg {
-      background-color: #aaa;
-      width: 100%;
-      padding: 20px;
-    }
-
-    /* Add a card effect for articles */
-    .card {
-      background-color: white;
-      padding: 20px;
-      margin-top: 20px;
-    }
-
-    /* Clear floats after the columns */
-    .row:after {
-      content: "";
-      display: table;
-      clear: both;
-    }
-
-
-    /*TODO: how to make the footer center*/
-    .footer {
-      position: fixed;
-      z-index: 999;
-      bottom: 0px;
-      width: 100vw;
-      background-color: #fff7dd;
-      /*height: 2em;*/
-    }
-
-
-    /* Style the topnav links */
-    .footer a {
-      float: left;
-      display: block;
-      color: black;
-      text-align: center;
-      padding: 10px 10px;
-      text-decoration: none;
-    }
-
-
-    /* Change color on hover */
-    .footer a:hover {
-      background-color: #ffe68c;
-      color: black;
-    }
-
-    /* Responsive layout - when the screen is less than 800px wide, make the two columns stack on top of each other instead of next to each other */
-    @media screen and (max-width: 800px) {
-      .leftcolumn, .rightcolumn {   
-        width: 100%;
-        padding: 0;
-      }
-    }
-
-    /* Responsive layout - when the screen is less than 400px wide, make the navigation links stack on top of each other instead of next to each other */
-    @media screen and (max-width: 400px) {
-      .topnav a {
-        float: none;
-        width: 100%;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
@@ -148,23 +22,27 @@
 
   <div class="topnav">
     <a href="index.html">About</a>
-    <a href="blog.html">Blog</a>
-    <a href="recipes.html">Recipes</a>
-    <a href="photos.html">Photos</a>
-    <a href="personal_projects.html" style="float:right">Personal Projects</a>
+    <a href="projects.html">Projects</a>
+    <a href="photos.html">Photography</a>
+    <a href="blog.html" class="float-right">how I wrote this website</a>
   </div>
 
   <div class="row">
     <div class="leftcolumn">
       <div class="card">
         <img src="images/camera_deconstructed.png" alt="Deconstructed Camera" width="100%" height="100%">
-        <p>I'm a film camera!  Anne likes me!</p>
+        <p>art!</p>
       </div>
     </div>
     <div class="rightcolumn"> 
       <div class="card">
-        <h2>Welcome to photography page!</h2>
-        <h5>May 26, 2019</h5>
+        <h2>Welcome to the photography page!</h2>
+        <h5>As of Jan 27, 2026</h5>
+        <p>I still take photos but I have since stopped piwigo hosting. Still noodling in public on what to do next</p>
+      </div>
+      <div class="card">
+        <h2>The Old Photos!</h2>
+        <h5>Changelog: May 26, 2019</h5>
         <p>I'm using <a href="https://piwigo.org/">Piwigo</a> since it's an open-source and unlimited photo hosting website.  Eventually, I'll host this whole website.  For now, you can checkout my Piwigo hosted galleries at <a href="https://herroannekim.piwigo.com/">https://herroannekim.piwigo.com/</a> </p>
         <p>Another TODO for photos is to figure out how to make a purely html and CSS photo gallery.  I was playing around with this <a href="http://thecodeplayer.com/walkthrough/css3-image-slider-with-stylized-thumbnails">CodePlayer Code</a>, but I could not quite figure out how to edit it such that the images could be my own images.  I think it has to do something with the particulars of the dimensions or image size. Another alternative was to use this <a href="https://basicuse.net/articles/pl/textile/html_css/how_to_create_a_simple_css_gallery_without_using_javascript">BASICuse example</a> made by a Sergey Fedus.  If you can help me out with either of these lines or alternative examples of purely html and css photo galleries, please contact me.  Thanks! </p>
         <p>For now, I'll just keeps my favorite photos of 2018 statically here.  Enjoy~</p>
@@ -183,17 +61,11 @@
   </div>
 
   <div class="footer">
-    <a href="docs/Anne_Kim_2019_May_Resume.pdf" style="float:center">Resume</a>
-    <a href="https://twitter.com/herroannekim" style="float:center">Twitter</a>
-    <a href="https://www.linkedin.com/in/herroannekim" style="float:center">LinkedIn</a>
-    <a href="https://github.com/herroannekim" style="float:center">Github</a>
-    <a href="https://keybase.io/herroannekim" style="float:center">Keybase</a>
-    <a href="mailto:anneykim@mit.edu" target="_top">Email</a>
+    <a href="docs/Anne_Kim_resume_1page_2026.pdf">Resume</a>
+    <a href="https://www.linkedin.com/in/helloannekim">LinkedIn</a>
+    <a href="https://github.com/helloannekim">Github</a>
+    <a href="mailto:annekim@alum.mit.edu" target="_top">Email</a>
   </div>
-
-  <!-- We will use PrefixFree - a script that takes care of CSS3 vendor prefixes
-  You can download it from http://leaverou.github.com/prefixfree/ -->
-  <!-- <script src="http://thecodeplayer.com/uploads/js/prefixfree.js" type="text/javascript"></script> -->
 
 </body>
 
